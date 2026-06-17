@@ -1,0 +1,8 @@
+{
+  "appId": "com.debtfree.app",
+  "appName": "DebtFree",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

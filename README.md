@@ -1,6 +1,12 @@
 Debt Freedom Tracker
 ====================
 
+I've vibe coded this app for use in keeping track of debt payments and expenses. 
+The basic idea is to visually track how long it would take to pay off any debt obligations,
+while also monitoring spending.
+
+====================
+
 This is your own copy of the app. It runs entirely on your device — there is no
 account, no sign-up, and nothing is sent anywhere. Everything you type is saved
 right in your browser, or locally on the device you use.
